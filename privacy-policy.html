@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppLock — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1a1a1a; }
+    h1 { font-size: 1.8rem; } h2 { font-size: 1.2rem; margin-top: 1.8em; }
+    code { background: #f0f0f0; padding: 1px 5px; border-radius: 4px; }
+    .muted { color: #666; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>AppLock — Privacy Policy</h1>
+  <p class="muted">Last updated: 29 June 2026 · Developer: Raju Kumar Yadav · Contact: raju@astha.ai</p>
+
+  <p>AppLock is a privacy-first app locker. It is designed so that <strong>your data never leaves your
+  device</strong>. There is no developer account, no analytics, and no server that receives your data.</p>
+
+  <h2>What AppLock does NOT collect</h2>
+  <p>AppLock does not collect, transmit, sell, or share any personal data. We have no servers and no
+  analytics SDKs. Your PIN, the list of locked apps, and all settings stay on your device.</p>
+
+  <h2>Data stored on your device</h2>
+  <ul>
+    <li><strong>Your PIN</strong> is never stored. Only a salted, hardware-key-peppered Argon2id
+      verifier is kept on-device, so the PIN itself cannot be recovered from storage.</li>
+    <li><strong>The list of apps you choose to lock</strong> and your preferences (theme, re-lock
+      mode, etc.) are stored locally.</li>
+    <li>Optional <strong>encrypted backups</strong> go only to <em>your own</em> storage that you
+      choose (e.g. a file you export). We never receive them.</li>
+  </ul>
+
+  <h2>Permissions and why they are used</h2>
+  <ul>
+    <li><strong>Usage Access</strong> — to detect which app is in the foreground so a protected app
+      can be locked. Read on-device only.</li>
+    <li><strong>Display over other apps</strong> — to show the lock screen over a protected app.</li>
+    <li><strong>Accessibility ("Instant Lock", optional)</strong> — used <em>only</em> to detect the
+      moment a protected app comes to the foreground so the lock appears instantly with no content
+      flash. It reads only which app is in front; it never reads, collects, stores, or shares your
+      screen contents. This is optional and can be turned off anytime.</li>
+    <li><strong>Biometric / Fingerprint (optional)</strong> — to unlock with your fingerprint. Handled
+      entirely by the Android system; AppLock never sees your biometric data.</li>
+    <li><strong>Notifications</strong> — to show the ongoing "protection active" notification required
+      for the background service.</li>
+  </ul>
+
+  <h2>Children's privacy</h2>
+  <p>AppLock does not target children and collects no data from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be posted at this URL.</p>
+
+  <p class="muted">AppLock is open about its behavior; because there is no backend, there is no data
+  for us to access, retain, or disclose.</p>
+</body>
+</html>
